@@ -1,0 +1,8 @@
+streamlit
+numpy
+pickle
+os
+sklearn
+load_iris
+train_test_split
+RandomForestClassifier
